@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kartu Data Diri - Andi Saputra</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #1a2a6c, #2b5876);
+        padding: 20px;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 400px;
+        background-color: #0a0a2a;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        color: #fff;
+        position: relative;
+      }
+
+      .card-header {
+        background-color: #1a2a6c;
+        padding: 25px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .card-header::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.1) 0%,
+          rgba(255, 255, 255, 0) 60%
+        );
+        transform: rotate(30deg);
+      }
+
+      .card-title {
+        font-size: 24px;
+        margin-bottom: 5px;
+        color: #ffffff;
+        position: relative;
+        z-index: 1;
+      }
+
+      .card-subtitle {
+        font-size: 14px;
+        color: #a0c4ff;
+        position: relative;
+        z-index: 1;
+      }
+
+      .card-body {
+        padding: 25px;
+      }
+
+      .info-group {
+        margin-bottom: 20px;
+        position: relative;
+        padding-left: 30px;
+      }
+
+      .info-group:last-child {
+        margin-bottom: 0;
+      }
+
+      .info-icon {
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: #4a86e8;
+        font-size: 18px;
+        width: 24px;
+        height: 24px;
+        background: rgba(74, 134, 232, 0.1);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .info-label {
+        font-size: 12px;
+        color: #a0c4ff;
+        margin-bottom: 5px;
+      }
+
+      .info-value {
+        font-size: 16px;
+        color: #ffffff;
+        font-weight: 500;
+      }
+
+      .hobbies {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 5px;
+      }
+
+      .hobby-tag {
+        background: rgba(74, 134, 232, 0.2);
+        color: #a0c4ff;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        border: 1px solid rgba(74, 134, 232, 0.3);
+      }
+
+      .card-footer {
+        background-color: rgba(10, 10, 42, 0.7);
+        padding: 15px 25px;
+        text-align: center;
+        border-top: 1px solid rgba(74, 134, 232, 0.2);
+      }
+
+      .signature {
+        font-family: "Dancing Script", cursive;
+        font-size: 18px;
+        color: #a0c4ff;
+        margin-top: 5px;
+      }
+
+      .watermark {
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        opacity: 0.05;
+        font-size: 80px;
+        font-weight: bold;
+        color: white;
+        transform: rotate(-15deg);
+        pointer-events: none;
+        user-select: none;
+      }
+
+      @media (max-width: 450px) {
+        .card {
+          max-width: 100%;
+        }
+
+        .card-header {
+          padding: 20px;
+        }
+
+        .card-body {
+          padding: 20px;
+        }
+      }
+    </style>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-header">
+        <h1 class="card-title">Andi Saputra</h1>
+        <p class="card-subtitle">Kartu Data Diri</p>
+      </div>
+
+      <div class="card-body">
+        <div class="info-group">
+          <div class="info-icon">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="info-label">Nama Lengkap</div>
+          <div class="info-value">Andi Saputra</div>
+        </div>
+
+        <div class="info-group">
+          <div class="info-icon">
+            <i class="fas fa-birthday-cake"></i>
+          </div>
+          <div class="info-label">Tempat, Tanggal Lahir</div>
+          <div class="info-value">Bandung, 12 Mei 2002</div>
+        </div>
+
+        <div class="info-group">
+          <div class="info-icon">
+            <i class="fas fa-venus-mars"></i>
+          </div>
+          <div class="info-label">Jenis Kelamin</div>
+          <div class="info-value">Laki-laki</div>
+        </div>
+
+        <div class="info-group">
+          <div class="info-icon">
+            <i class="fas fa-home"></i>
+          </div>
+          <div class="info-label">Alamat</div>
+          <div class="info-value">Jl. Merdeka No. 45, Bandung</div>
+        </div>
+
+        <div class="info-group">
+          <div class="info-icon">
+            <i class="fas fa-pray"></i>
+          </div>
+          <div class="info-label">Agama</div>
+          <div class="info-value">Islam</div>
+        </div>
+
+        <div class="info-group">
+          <div class="info-icon">
+            <i class="fas fa-flag"></i>
+          </div>
+          <div class="info-label">Kewarganegaraan</div>
+          <div class="info-value">Indonesia</div>
+        </div>
+
+        <div class="info-group">
+          <div class="info-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="info-label">Hobi</div>
+          <div class="info-value">
+            <div class="hobbies">
+              <span class="hobby-tag">Membaca</span>
+              <span class="hobby-tag">Olahraga</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-footer">
+        <div class="signature">Andi Saputra</div>
+      </div>
+
+      <div class="watermark">AS</div>
+    </div>
+
+    <script>
+      // Efek interaktif saat kartu dihover
+      const card = document.querySelector(".card");
+
+      card.addEventListener("mousemove", (e) => {
+        const x = e.clientX - card.getBoundingClientRect().left;
+        const y = e.clientY - card.getBoundingClientRect().top;
+
+        const centerX = card.offsetWidth / 2;
+        const centerY = card.offsetHeight / 2;
+
+        const angleX = (y - centerY) / 20;
+        const angleY = (centerX - x) / 20;
+
+        card.style.transform = `perspective(1000px) rotateX(${angleX}deg) rotateY(${angleY}deg)`;
+      });
+
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "perspective(1000px) rotateX(0) rotateY(0)";
+        card.style.transition = "transform 0.5s ease";
+      });
+
+      card.addEventListener("mouseenter", () => {
+        card.style.transition = "none";
+      });
+    </script>
+  </body>
+</html>
